@@ -1,0 +1,38 @@
+{
+  "initial_state": "home",
+  "states": [
+    {
+      "name": "home",
+      "target": {
+        "joint_names": ["shoulder", "elbow"],
+        "positions": [0.35, 0.0]
+      },
+      "epsilon": 0.02,
+      "hold_seconds": 0.8,
+      "on_arrival": "raise",
+      "transitions": [{"name": "raise", "next_state": "raised"}]
+    },
+    {
+      "name": "raised",
+      "target": {
+        "joint_names": ["shoulder", "elbow"],
+        "positions": [1.1, -0.5]
+      },
+      "epsilon": 0.02,
+      "hold_seconds": 0.6,
+      "on_arrival": "wave_left",
+      "transitions": [{"name": "wave_left", "next_state": "left"}]
+    },
+    {
+      "name": "left",
+      "target": {
+        "joint_names": ["shoulder", "elbow"],
+        "positions": [0.8, 0.3]
+      },
+      "epsilon": 0.02,
+      "hold_seconds": 0.4,
+      "on_arrival": "return",
+      "transitions": [{"name": "return", "next_state": "home"}]
+    }
+  ]
+}

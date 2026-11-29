@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Project 3 — Robot choreography</title>
+<style>body{max-width:850px;margin:50px auto;padding:0 24px;font:17px/1.6 system-ui;color:#203040}video{width:100%;background:#101822;border-radius:10px}h1{line-height:1.2}</style></head>
+<body><h1>Project 3: My robot choreography</h1>
+<!-- Replace bracketed text, place your video beside this page, and incorporate
+     the content into your course portfolio. -->
+<p>[Describe your robot's links, joint types, and intended performance.]</p>
+<video controls playsinline src="robot-choreography.webm">Your browser does not support this video. <a href="robot-choreography.webm">Download it.</a></video>
+<h2>My choreography</h2><p>[Describe your own states, transitions, arrival tolerances, and pauses. Explain one design choice and what you learned.]</p>
+<h2>How I drew the robot</h2><p>My Python runtime parses the URDF and computes forward kinematics using unit quaternions. It publishes each link's world pose on /xform_world. A separate Python viewer bridge subscribes over TCP and supplies the column-major matrices to an offline browser canvas renderer. The renderer applies each world matrix and visual origin to boxes, cylinders, and spheres. Link connections show a skeleton where meshes are unavailable.</p>
+<h2>Credits</h2><p>[For the bundled primitive robot: Studio arm URDF created for this project.]</p>
+<!-- If showing Fetch, use: Fetch robot description © Fetch Robotics, Inc.,
+     CC BY-NC-SA 4.0. Keep LICENSE.md with a redistributed Fetch URDF. -->
+</body></html>

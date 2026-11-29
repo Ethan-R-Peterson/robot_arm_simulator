@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
